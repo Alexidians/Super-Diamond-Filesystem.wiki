@@ -1,0 +1,3 @@
+In this documentation. we will learn how to use the FS.data object to write using custom code.
+
+you will learn getting the data object in Custom Read Documentation. but to set the data. use `await FS.setData(newdata)`. this will do everything needed to run whenever updating the data. it also checks if the filesystem meets the requirements for that data. this is all about custom writes. to learn more. check the Encoding Documentation.
