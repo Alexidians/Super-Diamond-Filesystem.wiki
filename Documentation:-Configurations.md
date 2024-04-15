@@ -1,0 +1,3 @@
+In this documentation. we will talk about configurations.
+
+lets start off with the simplest configuration value. its called "ConfigSet". its default value is true. when the library detects its missing. it will reset the config to defualt. next off is "MaxFSHandlers". its default value is 100. this config sets the maximum amount of filesystem handlers that can be open. And next one is "MemFSMaxSize". its default value is 10737418240. which is aproximetly 10GB. this config states the maximum amount of storage a memory Filesystem can use in bytes. and the last one. its "StorageFSMaxSize". its default value is 10737418240. which is approxmetly 10GB. this states how much storage a Storage Filesystem can use in bytes.
